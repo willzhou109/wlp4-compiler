@@ -1,0 +1,5 @@
+long add(long x, long y) { return x + y; }
+long wain(long* a, long b) {
+    *a = 20;
+    return add(*a, *a * 2);
+}
