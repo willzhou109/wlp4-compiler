@@ -1,4 +1,4 @@
-# WLP4 Compiler — ARM64 Toolchain
+# WLP4 Compiler
 
 A complete compiler for **WLP4** (a statically-typed subset of C), targeting ARM64 assembly, written from scratch in C++. 
 
